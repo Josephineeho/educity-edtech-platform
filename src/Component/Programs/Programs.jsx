@@ -9,7 +9,7 @@ import progg_2 from '../../assets/progg_2.png';
 
 const Programs = () => {
   return (
-    <div className='programs'>
+    <div className='programs' >
       <div className="program">
         <img src={prog} alt="Program1" />
         <div className="caption">
